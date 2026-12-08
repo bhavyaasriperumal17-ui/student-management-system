@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f3f5fb;
+  color: #20243a;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #252b55;
+  color: white;
+  padding: 25px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.header p {
+  margin-top: 6px;
+  color: #c7cbe4;
+  font-size: 13px;
+}
+
+.header-badge {
+  background: #414a83;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 25px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #454fa0, #7774cf);
+  color: white;
+  border-radius: 18px;
+  padding: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  color: #d9dcff;
+}
+
+.welcome h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+  color: #e0e1ff;
+  font-size: 14px;
+}
+
+.total-card {
+  background: white;
+  color: #252b55;
+  border-radius: 14px;
+  padding: 20px 28px;
+  min-width: 155px;
+  text-align: center;
+}
+
+.total-card span {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+.total-card strong {
+  display: block;
+  font-size: 35px;
+  margin-top: 8px;
+}
+
+.form-card,
+.list-card {
+  background: white;
+  margin-top: 25px;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(30, 40, 90, 0.05);
+}
+
+.form-card h2,
+.list-card h2 {
+  font-size: 19px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444966;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 9px;
+  padding: 13px;
+  border: 1px solid #e0e3ed;
+  border-radius: 9px;
+  background: #fafbff;
+  font-size: 13px;
+  outline: none;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus {
+  border-color: #666bd0;
+  box-shadow: 0 0 0 3px rgba(102, 107, 208, 0.1);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.primary-btn {
+  background: #515bb4;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+}
+
+.primary-btn:hover {
+  background: #353f92;
+}
+
+.cancel-btn {
+  background: #eef0f7;
+  color: #444;
+  padding: 13px 22px;
+  border-radius: 8px;
+}
+
+.list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.list-heading h2 {
+  margin-bottom: 6px;
+}
+
+.list-heading p {
+  color: #85899d;
+  font-size: 12px;
+}
+
+.search {
+  max-width: 260px;
+  margin-top: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+th {
+  background: #f5f6fc;
+  color: #737891;
+  padding: 15px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eff0f5;
+  color: #454a60;
+}
+
+.department {
+  background: #eeeeff;
+  color: #5155a8;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 7px 10px;
+  border-radius: 6px;
+  margin-right: 5px;
+  font-size: 11px;
+}
+
+.edit-btn {
+  background: #e9edff;
+  color: #4b58b5;
+}
+
+.delete-btn {
+  background: #fff0f0;
+  color: #d34d4d;
+}
+
+.empty {
+  text-align: center;
+  padding: 45px 10px;
+  color: #777;
+}
+
+.empty h3 {
+  color: #343957;
+  margin-bottom: 8px;
+}
+
+.empty p {
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #999db0;
+  padding: 30px 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .header {
+    padding: 20px;
+  }
+
+  .container {
+    padding: 0 15px;
+    margin: 20px auto;
+  }
+
+  .welcome {
+    padding: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-card,
+  .list-card {
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .list-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .search {
+    max-width: 100%;
+  }
+}
